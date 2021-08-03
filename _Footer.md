@@ -1,0 +1,1 @@
+Located a gps wifi map locate device 
